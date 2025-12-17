@@ -1,4 +1,4 @@
-# FixMyTV Now
+# FixMyTV
 
 A modern Next.js website with Server-Side Rendering (SSR) for TV and satellite services.
 
@@ -7,15 +7,17 @@ A modern Next.js website with Server-Side Rendering (SSR) for TV and satellite s
 - ✅ Next.js 15.1+ with App Router
 - ✅ Server-Side Rendering (SSR) by default
 - ✅ Tailwind CSS with CSS variables for easy theming
-- ✅ Arabic language support (RTL)
-- ✅ Modern, responsive design
-- ✅ TV/Electronics market-themed UI
+- ✅ Arabic language support (RTL) with Cairo font
+- ✅ Modern, responsive design with animations
+- ✅ Black & Orange gradient theme
+- ✅ Framer Motion animations
+- ✅ Images from Unsplash
 
 ## Services
 
 1. **تركيب ريسيفيرات ودشوش** - Installation of receivers and satellite dishes
 2. **تصليح شاشات** - Screen/TV repair services
-3. **اشتراكات BN Sport** - BN Sport subscriptions
+3. **اشتراكات bein SPORTS** - bein SPORTS subscriptions
 
 ## Getting Started
 
@@ -71,4 +73,6 @@ All theme colors are defined in `styles/globals.css` using CSS variables. Update
 - **React 18.3** - UI library
 - **TypeScript 5.7+** - Type safety
 - **Tailwind CSS 3.4+** - Utility-first CSS framework
+- **Framer Motion** - Animation library
+- **Cairo Font** - Arabic font from Google Fonts
 - **Server Components** - Automatic SSR (Server-Side Rendering)

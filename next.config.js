@@ -5,6 +5,15 @@ const nextConfig = {
   experimental: {
     optimizePackageImports: ["@/components"],
   },
+  images: {
+    remotePatterns: [
+      {
+        protocol: "https",
+        hostname: "images.unsplash.com",
+        pathname: "/**",
+      },
+    ],
+  },
 };
 
 module.exports = nextConfig;
